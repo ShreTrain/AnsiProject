@@ -6,7 +6,7 @@
   tasks:
     - name: Create become_user
       ansible.builtin.user:
-        name: motive_26
+        name: motive_27
         password: $6$mysalt$6b/k.A6QGquUj9wrP1911k4ZfdjifrbZIefzz7bX1HKqpMunLQPrFxIij8umqa8gaOG8n.wavJ38xKDOoS3md0
         comment: "This is service account for sap Admin"
         state: present
