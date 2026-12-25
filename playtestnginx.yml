@@ -1,6 +1,6 @@
 ---
 - name: Play to demonstrate assert module.
-  hosts: localhost
+  hosts: all
   gather_facts: true
   tasks:
     - name: check the status of nginx service.
